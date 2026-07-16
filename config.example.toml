@@ -1,0 +1,17 @@
+[server]
+bind = "127.0.0.1:8080"
+client_ip_header = "CF-Connecting-IP"
+
+[cors]
+allowed_origins = ["https://nazet.jp"]
+
+[storage]
+db_path = "minreactions.sqlite3"
+
+[reactions]
+allowed_emoji = ["👍", "❤️", "🎉", "🚀", "👀"]
+max_slug_len = 128
+
+[rate_limit]
+max_posts = 10
+window_secs = 60
